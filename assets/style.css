@@ -155,14 +155,14 @@ footer .bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;ju
   .nav ul.open{display:flex}
   .nav ul li a{display:block;padding:16px 4%}
   .menu-btn{display:block}
-  .nav .btn{display:none}
+  .nav .btn{padding:8px 14px;font-size:.85rem;margin-left:auto}.menu-btn{margin-left:12px}
   .grid,.services,.steps{grid-template-columns:1fr}
   .step{border-right:0;border-bottom:1px solid var(--line)}
   .stats{gap:24px}
   section{padding:70px 0}
 }
 
-@media (max-width:1120px) and (min-width:721px){.nav .btn{display:none}.nav ul{gap:18px;font-size:.9rem}}
+@media (max-width:1120px) and (min-width:721px){.nav ul{gap:18px;font-size:.9rem}}
 
 /* CEO */
 .ceo{display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:center}
