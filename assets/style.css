@@ -25,7 +25,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;
 .brand{display:flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:800;letter-spacing:.06em}
 .brand img{width:44px;height:44px;border-radius:12px;background:#fff;padding:2px;border:1px solid var(--line)}
 .brand span b{color:var(--red-2)}
-.nav ul{display:flex;gap:30px;list-style:none;font-size:.95rem;color:var(--muted)}
+.nav ul{display:flex;gap:24px;list-style:none;font-size:.95rem;color:var(--muted)}
 .nav ul a:hover{color:var(--text)}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:.95rem;transition:.25s;border:1px solid transparent;cursor:pointer}
 .btn-red{background:var(--red);color:#fff;box-shadow:0 10px 30px -10px rgba(225,6,0,.8)}
@@ -161,3 +161,5 @@ footer .bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;ju
   .stats{gap:24px}
   section{padding:70px 0}
 }
+
+@media (max-width:1120px) and (min-width:721px){.nav .btn{display:none}.nav ul{gap:18px;font-size:.9rem}}
