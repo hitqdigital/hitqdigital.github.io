@@ -1,7 +1,7 @@
 :root{
   --red:#e10600; --red-2:#ff2d20; --ink:#f6f6f8; --ink-2:#ffffff; --ink-3:#f1f1f4;
   --line:#e3e3ea; --text:#121216; --muted:#5f5f6c; --radius:18px;
-  --font-display:"Orbitron",system-ui,sans-serif; --font:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --font-display:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif; --font-brand:"Orbitron",system-ui,sans-serif; --font:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -22,7 +22,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;
 /* nav */
 .nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(255,255,255,.8);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:800;letter-spacing:.06em}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--font-brand);font-weight:800;letter-spacing:.06em}
 .brand img{width:44px;height:44px;border-radius:12px;background:#fff;padding:2px;border:1px solid var(--line)}
 .brand span b{color:var(--red-2)}
 .nav ul{display:flex;gap:24px;list-style:none;font-size:.95rem;color:var(--muted)}
