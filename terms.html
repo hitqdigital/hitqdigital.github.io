@@ -16,10 +16,10 @@
     <a href="https://hitqdigital.online" class="brand"><img src="assets/logo.png" alt="HitQ Digital logo"><span>HIT<b>Q</b> DIGITAL</span></a>
     <ul id="menu">
       <li><a href="https://hitqdigital.online">Home</a></li>
-      <li><a href="https://hitqdigital.online/#services">Services</a></li>
-      <li><a href="https://hitqdigital.online/#process">Process</a></li>
-      <li><a href="https://hitqdigital.online/#team">Team</a></li>
-      <li><a href="https://hitqdigital.online/#contact">Contact</a></li>
+      <li><a href="https://hitqdigital.online" data-go="services">Services</a></li>
+      <li><a href="https://hitqdigital.online" data-go="process">Process</a></li>
+      <li><a href="https://hitqdigital.online" data-go="team">Team</a></li>
+      <li><a href="https://hitqdigital.online" data-go="contact">Contact</a></li>
       <li><a href="privacy-policy">Privacy Policy</a></li>
       <li><a href="terms" class="active">Terms &amp; Conditions</a></li>
       <li><a href="eula">EULA</a></li>
@@ -118,5 +118,8 @@
 <footer><div class="wrap">
   <div class="bottom"><span>© 2026 HitQ Digital. All rights reserved.</span><span><a href="privacy-policy">Privacy Policy</a> · <a href="terms">Terms &amp; Conditions</a> · <a href="eula">EULA</a></span></div>
 </div></footer>
+<script>
+document.querySelectorAll('a[data-go]').forEach(a=>a.addEventListener('click',()=>sessionStorage.setItem('go',a.dataset.go)));
+</script>
 </body>
 </html>

@@ -24,10 +24,10 @@
     <a href="https://hitqdigital.online" class="brand"><img src="assets/logo.png" alt="HitQ Digital logo"><span>HIT<b>Q</b> DIGITAL</span></a>
     <ul id="menu">
       <li><a href="https://hitqdigital.online" class="active">Home</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#process">Process</a></li>
-      <li><a href="#team">Team</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://hitqdigital.online" data-go="services">Services</a></li>
+      <li><a href="https://hitqdigital.online" data-go="process">Process</a></li>
+      <li><a href="https://hitqdigital.online" data-go="team">Team</a></li>
+      <li><a href="https://hitqdigital.online" data-go="contact">Contact</a></li>
       <li><a href="privacy-policy">Privacy Policy</a></li>
       <li><a href="terms">Terms &amp; Conditions</a></li>
       <li><a href="eula">EULA</a></li>
@@ -44,8 +44,8 @@
       <h1>We build <em>games</em> &amp; apps people can't put down.</h1>
       <p class="lead">HitQ Digital is an independent studio designing, developing and publishing mobile games and utility apps for Android, iOS and the web — fast, polished and made for players.</p>
       <div class="cta">
-        <a href="#portfolio" class="btn btn-red">▶ View portfolio</a>
-        <a href="#contact" class="btn btn-ghost">Work with us</a>
+        <a href="https://hitqdigital.online" data-go="portfolio" class="btn btn-red">▶ View portfolio</a>
+        <a href="https://hitqdigital.online" data-go="contact" class="btn btn-ghost">Work with us</a>
       </div>
       <div class="stats">
         <div><b>Android</b><span>Google Play</span></div>
@@ -84,7 +84,7 @@
           <div class="badges"><span class="badge red">Game</span><span class="badge">Arcade</span><span class="badge">Coming soon</span></div>
           <h3>Turbo Dash</h3>
           <p>High-speed lane-switching racer with one-tap controls, daily challenges and unlockable rides.</p>
-          <div class="links"><a href="#contact">Get notified →</a></div>
+          <div class="links"><a href="https://hitqdigital.online" data-go="contact">Get notified →</a></div>
         </div>
       </article>
       <article class="card rv" data-k="game">
@@ -93,7 +93,7 @@
           <div class="badges"><span class="badge red">Game</span><span class="badge">Puzzle</span><span class="badge">Coming soon</span></div>
           <h3>Block Quest</h3>
           <p>Relaxing block puzzle with hundreds of handcrafted levels and a calm, minimal soundtrack.</p>
-          <div class="links"><a href="#contact">Get notified →</a></div>
+          <div class="links"><a href="https://hitqdigital.online" data-go="contact">Get notified →</a></div>
         </div>
       </article>
       <article class="card rv" data-k="app">
@@ -102,7 +102,7 @@
           <div class="badges"><span class="badge red">App</span><span class="badge">Utility</span><span class="badge">Coming soon</span></div>
           <h3>Snap Tools</h3>
           <p>All-in-one photo toolkit: crop, compress, convert and share images in seconds.</p>
-          <div class="links"><a href="#contact">Get notified →</a></div>
+          <div class="links"><a href="https://hitqdigital.online" data-go="contact">Get notified →</a></div>
         </div>
       </article>
       <article class="card rv" data-k="game">
@@ -111,7 +111,7 @@
           <div class="badges"><span class="badge red">Game</span><span class="badge">Shooter</span><span class="badge">Coming soon</span></div>
           <h3>Pixel Invaders</h3>
           <p>Retro-inspired space shooter with boss waves, power-ups and global leaderboards.</p>
-          <div class="links"><a href="#contact">Get notified →</a></div>
+          <div class="links"><a href="https://hitqdigital.online" data-go="contact">Get notified →</a></div>
         </div>
       </article>
       <article class="card rv" data-k="app">
@@ -120,7 +120,7 @@
           <div class="badges"><span class="badge red">App</span><span class="badge">Productivity</span><span class="badge">Coming soon</span></div>
           <h3>Daily Focus</h3>
           <p>Simple habit tracker and to-do list with streaks, reminders and home-screen widgets.</p>
-          <div class="links"><a href="#contact">Get notified →</a></div>
+          <div class="links"><a href="https://hitqdigital.online" data-go="contact">Get notified →</a></div>
         </div>
       </article>
       <article class="card rv" data-k="game">
@@ -129,7 +129,7 @@
           <div class="badges"><span class="badge red">Game</span><span class="badge">Sports</span><span class="badge">Coming soon</span></div>
           <h3>Flick Kick</h3>
           <p>Swipe-to-shoot football challenge with physics-based curves and tournament modes.</p>
-          <div class="links"><a href="#contact">Get notified →</a></div>
+          <div class="links"><a href="https://hitqdigital.online" data-go="contact">Get notified →</a></div>
         </div>
       </article>
     </div>
@@ -249,7 +249,7 @@
     <div class="top">
       <a href="https://hitqdigital.online" class="brand"><img src="assets/logo.png" alt=""><span>HIT<b>Q</b> DIGITAL</span></a>
       <nav>
-        <a href="https://hitqdigital.online">Home</a><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#contact">Contact</a>
+        <a href="https://hitqdigital.online">Home</a><a href="https://hitqdigital.online" data-go="portfolio">Portfolio</a><a href="https://hitqdigital.online" data-go="services">Services</a><a href="https://hitqdigital.online" data-go="contact">Contact</a>
         <a href="privacy-policy">Privacy Policy</a><a href="terms">Terms &amp; Conditions</a><a href="eula">EULA</a>
       </nav>
     </div>
@@ -271,6 +271,12 @@ document.getElementById('cform').onsubmit=e=>{
   const body=`Name: ${f.name.value}\nEmail: ${f.email.value}\n\n${f.msg.value}`;
   location.href=`mailto:hitqdigital@gmail.com?subject=${encodeURIComponent('[Website] '+f.topic.value)}&body=${encodeURIComponent(body)}`;
 };
+// Section links: scroll without putting # in the address bar
+function goTo(id,smooth){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:smooth?'smooth':'auto'});}
+document.querySelectorAll('a[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();goTo(a.dataset.go,true);document.getElementById('menu').classList.remove('open');}));
+(()=>{let id=sessionStorage.getItem('go');sessionStorage.removeItem('go');
+  if(location.hash){id=location.hash.slice(1);history.replaceState(null,'',location.pathname+location.search);}
+  if(id)window.addEventListener('load',()=>goTo(id,false));})();
 </script>
 </body>
 </html>
