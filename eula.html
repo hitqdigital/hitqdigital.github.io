@@ -11,10 +11,23 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="nav"><div class="wrap">
-  <a href="index.html" class="brand"><img src="assets/logo.png" alt="HitQ Digital logo"><span>HIT<b>Q</b> DIGITAL</span></a>
-  <a href="index.html" class="btn btn-ghost">← Home</a>
-</div></header>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="HitQ Digital logo"><span>HIT<b>Q</b> DIGITAL</span></a>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#process">Process</a></li>
+      <li><a href="index.html#team">Team</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      <li><a href="eula.html" class="active">EULA</a></li>
+    </ul>
+    <a href="mailto:hitqdigital@gmail.com?subject=Enquiry%20from%20hitqdigital.online" class="btn btn-red">✉ Contact us</a>
+    <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
 
 <main class="legal"><div class="wrap">
 <span class="kicker">// Legal</span>
